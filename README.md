@@ -12,7 +12,7 @@ One line about being roasted for so long that the sun set, rose, and set again: 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (166 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (162 characters, one line, deterministic).
 
 ---
 
